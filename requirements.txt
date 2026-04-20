@@ -1,0 +1,12 @@
+umap-learn
+scanpy
+anndata
+pandas
+numpy
+matplotlib
+seaborn
+flowio
+flowkit
+pyarrow
+jupyter
+ipykernel
